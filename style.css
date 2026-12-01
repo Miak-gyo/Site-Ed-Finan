@@ -1,0 +1,102 @@
+:root{--navy:#14233F;--ice:#7FC4E8;--ember:#F26B1D;--frost:#F3F7FA;--ink:#18202E;--muted:#556074;--line:#D5DEE7;
+--display:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Hanken Grotesk","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{font:400 1.0625rem/1.6 var(--body);color:var(--ink);background:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:5rem 0}
+h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
+h3{font-size:1.25rem;margin-bottom:.6rem}
+.lead{max-width:60ch;color:var(--muted);margin-bottom:2rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.btn{display:inline-block;padding:.9rem 1.6rem;border:0;border-radius:999px;background:var(--ember);color:var(--navy);font:700 1rem var(--body);text-decoration:none;cursor:pointer}
+.btn:hover{background:#ff8236}
+.ghost{display:inline-block;margin-left:1rem;padding:.9rem .5rem;font-weight:500}
+
+/* Topo */
+.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:2rem;min-height:4rem}
+.logo{font:800 1.3rem var(--display);letter-spacing:.06em;text-decoration:none}
+.top nav{display:flex;gap:1.5rem;margin-left:auto;font-size:.95rem}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.cart{padding:.4rem 1rem;border:1.5px solid var(--ice);border-radius:999px;text-decoration:none;font-size:.95rem}
+
+/* Hero: coloque sua imagem em src/img/hero.jpg. Sem ela, aparecem as ondas azul e laranja. */
+.hero{min-height:34rem;padding:7rem 0;display:flex;align-items:center;color:#fff;
+background:
+ linear-gradient(90deg,rgba(20,35,63,.92) 0%,rgba(20,35,63,.7) 40%,rgba(20,35,63,0) 75%),
+ url("img/hero.jpg") center/cover no-repeat,
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cpath fill='%237FC4E8' fill-opacity='.35' d='M0 300C150 220 300 380 450 300S700 220 800 280V500H0z'/%3E%3Cpath fill='%23F26B1D' fill-opacity='.6' d='M0 380C150 300 300 460 450 380S700 300 800 360V500H0z'/%3E%3C/svg%3E") right bottom/cover no-repeat,
+ var(--navy)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);max-width:13ch;margin-bottom:1rem}
+.hero p{max-width:32ch;margin-bottom:2rem;font-size:1.2rem;color:#DCEAF5}
+
+/* Como funciona */
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;padding:2.5rem;border-radius:28px;
+--panel:#EAF0F5;--glow:#9AA9B8;background:var(--panel);transition:background .4s}
+.demo[data-mode=warm]{--panel:#FFE4D0;--glow:var(--ember)}
+.demo[data-mode=cool]{--panel:#DDF0FA;--glow:#2FA3E0}
+.tee{display:block;width:min(260px,100%);margin:auto;fill:var(--tee,#1B2D52);stroke:rgba(0,0,0,.2);stroke-width:1.5}
+.demo .tee{filter:drop-shadow(0 0 26px var(--glow));transition:filter .4s}
+.demo label{font-weight:700}
+.reading{font:800 2.6rem var(--display)}
+.demo input{width:100%;margin:.5rem 0 1.5rem;accent-color:var(--ember)}
+
+/* Diferenciais */
+.effects{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-bottom:2.5rem}
+.effect{padding:2rem;border-radius:24px 24px 24px 4px}
+.effect--cool{background:#DDF0FA}
+.effect--warm{background:#FFE4D0;border-radius:24px 24px 4px 24px}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem;padding:0;list-style:none}
+.perks li{padding:1.25rem 0;border-top:1px solid var(--line)}
+
+/* Compra */
+.buy{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.stage{display:grid;place-items:center;padding:3rem;border-radius:28px;background:var(--frost)}
+.stage .tee{width:min(320px,100%);transition:fill .3s}
+.price{font:800 2rem var(--display);margin-bottom:.75rem}
+.price small{font:400 1rem var(--body);color:var(--muted)}
+fieldset{border:0;padding:0;margin-bottom:1.5rem}
+legend{font-weight:700;margin-bottom:.5rem}
+.swatches,.sizes{display:flex;flex-wrap:wrap;gap:.6rem}
+.swatches legend,.sizes legend{flex-basis:100%}
+label{position:relative;cursor:pointer}
+label input{position:absolute;opacity:0}
+.swatches span{display:block;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--c);border:1px solid rgba(0,0,0,.25)}
+.sizes span{display:block;min-width:3rem;padding:.55rem .9rem;border:1.5px solid var(--line);border-radius:10px;text-align:center;font-weight:700}
+input:checked+span{outline:3px solid var(--ember);outline-offset:2px}
+.sizes input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff;outline:0}
+input:focus-visible+span{outline:3px solid var(--navy);outline-offset:3px}
+#buy-status{margin-top:1rem;min-height:1.6em;font-weight:500}
+#buy-status.erro{color:#B3261E}
+
+/* Ficha, avaliações, rodapé */
+.alt{background:var(--frost)}
+.spec{display:grid;grid-template-columns:13rem 1fr;border-top:1px solid var(--line)}
+.spec dt,.spec dd{padding:1rem 0;border-bottom:1px solid var(--line)}
+.spec dt{font-weight:700}
+.spec dd{margin:0}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+blockquote{padding-left:1.25rem;border-left:4px solid var(--ice)}
+blockquote:nth-child(2){border-color:var(--ember)}
+blockquote:nth-child(3){border-color:var(--navy)}
+cite{display:block;margin-top:.75rem;font-style:normal;font-weight:700;color:var(--muted)}
+footer{padding:3rem 0;background:var(--navy);color:#DCEAF5}
+footer strong{color:#fff;font:800 1.2rem var(--display)}
+.small{margin-top:1rem;font-size:.9rem;color:#9FB2C8}
+
+@media (max-width:760px){
+ section{padding:3.5rem 0}
+ .top nav{display:none}
+ .cart{margin-left:auto}
+ .demo,.effects,.perks,.buy,.quotes{grid-template-columns:1fr}
+ .demo{padding:1.5rem}
+ .spec{grid-template-columns:1fr}
+ .spec dt{padding-bottom:0;border-bottom:0}
+ .hero{padding:4.5rem 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

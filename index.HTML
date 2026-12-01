@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termotec Pro-Balance | Conforto inteligente. Em qualquer clima.</title>
+<meta name="description" content="Camiseta inteligente com microcápsulas termorreguladoras: refresca no calor e retém o calor do corpo no frio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tee" viewBox="0 0 200 200"><path d="M70 20 40 32 8 66l24 24 18-12v102h100V78l18 12 24-24-32-34-30-12c-6 14-54 14-60 0z"/></symbol></svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#topo">TERMOTEC</a>
+    <nav aria-label="Principal">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#ficha">Ficha técnica</a>
+      <a href="#avaliacoes">Avaliações</a>
+    </nav>
+    <a class="cart" href="#comprar">Carrinho (<span id="cart-count">0</span>)</a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap">
+      <h1>TERMOTEC: Conforto Inteligente em Qualquer Clima</h1>
+      <p>Controle térmico na medida certa do seu movimento.</p>
+      <a class="btn" href="#comprar">Comprar agora</a>
+      <a class="ghost" href="#como-funciona">Ver como funciona</a>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <h2>Nem calor excessivo, nem frio desconfortável</h2>
+      <p class="lead">As microcápsulas termorreguladoras do tecido absorvem, armazenam e liberam calor conforme o seu corpo e o ambiente pedem. Como você não pode tocar no tecido por aqui, simulamos: mude a temperatura e veja a camiseta reagir.</p>
+      <div class="demo" id="demo" data-mode="ok">
+        <svg class="tee" viewBox="0 0 200 200" role="img" aria-label="Camiseta Termotec"><use href="#tee"/></svg>
+        <div>
+          <label for="temp">Temperatura do ambiente</label>
+          <p class="reading" id="temp-out" aria-hidden="true">22 °C</p>
+          <input type="range" id="temp" min="0" max="40" value="22">
+          <h3 id="demo-title"></h3>
+          <p id="demo-msg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diferenciais">
+    <div class="wrap">
+      <h2>Feita para o seu dia inteiro</h2>
+      <div class="effects">
+        <article class="effect effect--cool">
+          <h3><span aria-hidden="true">❄️</span> Resfriamento ativo: efeito azul</h3>
+          <p>Quando o corpo aquece durante o treino ou em dias quentes, as fibras dissipam o calor e aceleram a evaporação do suor, gerando frescor imediato.</p>
+        </article>
+        <article class="effect effect--warm">
+          <h3><span aria-hidden="true">🔥</span> Retenção térmica: efeito laranja</h3>
+          <p>Em ambientes frios ou com vento, a trama do tecido retém o calor natural do corpo para evitar o resfriamento brusco.</p>
+        </article>
+      </div>
+      <ul class="perks">
+        <li><strong><span aria-hidden="true">💧</span> Secagem ultra-rápida</strong><br>Tecido respirável que não fica pesado com o suor e evita manchas de transpiração.</li>
+        <li><strong><span aria-hidden="true">🛡️</span> Ação antibacteriana e antiodor</strong><br>Tratamento com íons de prata que impede a proliferação de bactérias causadoras de mau cheiro, mesmo após horas de uso.</li>
+        <li><strong><span aria-hidden="true">☀️</span> Proteção UV50+</strong><br>Bloqueia até 98% dos raios solares UVA e UVB, ideal para corridas e caminhadas ao ar livre.</li>
+        <li><strong><span aria-hidden="true">🌿</span> Sustentável e sem ferro</strong><br>Poliamida biodegradável e elastano de alta durabilidade: não amassa e não precisa passar.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="comprar" class="shop">
+    <div class="wrap buy">
+      <div class="stage">
+        <svg class="tee" id="product-tee" viewBox="0 0 200 200" role="img" aria-label="Camiseta Termotec Pro-Balance"><use href="#tee"/></svg>
+      </div>
+      <form id="buy" novalidate>
+        <h2>Camiseta Inteligente Termotec Pro-Balance</h2>
+        <p class="price">R$ 149,90 <small>ou 3x de R$ 49,96 sem juros</small></p>
+        <p class="lead">Correndo sob o sol ou entrando em um ambiente com ar-condicionado, o tecido mantém a pele seca e na zona de conforto térmico.</p>
+        <fieldset class="swatches">
+          <legend>Cor: <span id="color-name">Azul Marinho</span></legend>
+          <label><input type="radio" name="cor" value="Azul Marinho" data-hex="#1B2D52" checked><span style="--c:#1B2D52"></span><i class="sr">Azul Marinho</i></label>
+          <label><input type="radio" name="cor" value="Preto Grafite" data-hex="#2B2E33"><span style="--c:#2B2E33"></span><i class="sr">Preto Grafite</i></label>
+          <label><input type="radio" name="cor" value="Cinza Mescla" data-hex="#A9AEB5"><span style="--c:#A9AEB5"></span><i class="sr">Cinza Mescla</i></label>
+          <label><input type="radio" name="cor" value="Branco Gelo" data-hex="#EEF3F6"><span style="--c:#EEF3F6"></span><i class="sr">Branco Gelo</i></label>
+        </fieldset>
+        <fieldset class="sizes">
+          <legend>Tamanho</legend>
+          <label><input type="radio" name="tam" value="P"><span>P</span></label>
+          <label><input type="radio" name="tam" value="M"><span>M</span></label>
+          <label><input type="radio" name="tam" value="G"><span>G</span></label>
+          <label><input type="radio" name="tam" value="GG"><span>GG</span></label>
+          <label><input type="radio" name="tam" value="XGG"><span>XGG</span></label>
+        </fieldset>
+        <button class="btn" type="submit">Adicionar ao carrinho</button>
+        <p id="buy-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="ficha" class="alt">
+    <div class="wrap">
+      <h2>Ficha técnica</h2>
+      <dl class="spec">
+        <dt>Composição</dt><dd>88% poliamida inteligente (tecnologia PCM, Phase Change Material) e 12% elastano</dd>
+        <dt>Modelagem</dt><dd>Athletic Fit: ajuste ergonômico que acompanha os movimentos sem apertar</dd>
+        <dt>Costuras</dt><dd>Flatlock: costuras planas que não causam atrito ou assaduras na pele</dd>
+        <dt>Peso aproximado</dt><dd>140 g, extremamente leve</dd>
+        <dt>Tamanhos</dt><dd>P, M, G, GG e XGG</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="avaliacoes">
+    <div class="wrap">
+      <h2>Quem já usa, aprova</h2>
+      <div class="quotes">
+        <blockquote><p>Uso para correr às 6h da manhã quando está frio e continuo com ela quando o sol esquenta. Simplesmente incrível!</p><cite>Lucas M., 28 anos</cite></blockquote>
+        <blockquote><p>Acabou aquele choque térmico de sair do calor da rua e entrar no escritório com ar-condicionado.</p><cite>Mariana S., 34 anos</cite></blockquote>
+        <blockquote><p>Minhas caminhadas começam no friozinho e terminam no sol. Não preciso mais trocar de blusa no meio do caminho.</p><cite>Helena R., 67 anos</cite></blockquote>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>TERMOTEC Activewear</strong>
+    <p>Conforto Inteligente. Em qualquer clima.</p>
+    <p class="small">Copyright © 2023 TERMOTEC Activewear. Todos os direitos reservados.</p>
+  </div>
+</footer>
+<script src="src/script.js"></script>
+</body>
+</html>
